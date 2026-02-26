@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practica 3</title>
+</head>
+<body>
+    <h1>Sumatoria de 1 hasta n</h1>
+    <label for ="numero">Hasta que numero quieres sumar?</label>
+    <br><input id = "numero" type ="number">
+    <br><button onclick="Calcularsumatoria()">Calcular</button>
+    <div id="resultado"></div>
+
+    <script>
+    function Calcularsumatoria() {
+        const numero = document.getElementById('numero').value
+        let sumatoria = 0;
+        for (let i = 1; i <= numero; i++) {
+            sumatoria += i;
+        }
+    document.getElementById('resultado').innerHTML= 'La sumatoria de 1 hasta  ' + numero + '  es  ' + sumatoria;
+    document.getElementById("resultado").style.color = "DeepPink";
+    }
+
+    </script>
+
+</body>
+</html>

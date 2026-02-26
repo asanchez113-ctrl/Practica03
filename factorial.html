@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Factoeial</title>
+</head>
+<body>
+    <h1>Calcular el factorial</h1>
+    <label for ="numero">Hasta que numero quieres calcular el factorial</label><br>
+    <input id ="numero" type="number">
+    <br><button onclick="CalcularFactorial()">Calcular</button>
+    <div id="resultado"></div>
+
+    <script>
+        function CalcularFactorial () {
+            const numero = document.getElementById('numero').value
+            let factorial = 1;
+            for (let i = 1; i <= numero; i++) {
+            factorial *= i;
+            }
+            document.getElementById('resultado').innerHTML = 'El factorial de  ' + numero + ' es ' + factorial; 
+            document.getElementById('resultado').style.color = "DeepPink"
+        }
+    </script>
+    
+</body>
+</html>

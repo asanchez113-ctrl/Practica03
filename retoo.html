@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reto - Andrea</title>
+</head>
+<body>
+    <h1> Reto: Serie númerica con validación </h1>
+    <label for="n">Escribe un numero entero positivo: </label><br>
+    <input id = "n" type="number">
+    <button onclick="CalcularR()">Calcular</button>
+    <div id = "resultado"></div>
+    
+    <script>
+        function CalcularR() {
+            let numero = document.getElementById('n').value; //Guardamos el valor que el usuario escribio 
+
+            if (numero <= 0 || numero == "") {
+                document.getElementById("resultado").innerHTML = "Ingresa un valor valido";
+                document.getElementById("resultado").style.color = "red";
+            } else {
+                let suma = 0;
+                let lista = "";
+
+                for (let i = 1; i <= numero; i++) {
+                    lista = lista + i + "";
+                    suma = suma + i;
+                }
+                let tipo = "";
+                if (numero % 2 == 0 ) {
+                    tipo = "  Es Par";
+                } else {
+                    tipo = "  Es Impar";
+                }
+                 document.getElementById("resultado").innerHTML = "Numeros:  " + lista + "<br>" + "Suma total:  " + suma + "<br>" + "El numero:  " + numero + ""  + tipo;
+                 document.getElementById("resultado").style.color = "DeepPink";
+
+            
+            }
+        }
+    </script>
+
+</body>
+</html>
